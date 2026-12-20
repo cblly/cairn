@@ -1,0 +1,26 @@
+{
+  "name": "cairn-contracts",
+  "version": "0.1.0",
+  "private": true,
+  "license": "SEE LICENSE IN ../LICENSE",
+  "description": "Cairn token, stake registry and job escrow",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "export-abi": "hardhat compile && hardhat run scripts/export-abi.ts --no-compile",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "gen-vectors": "hardhat run scripts/gen-merkle-vectors.ts --no-compile"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@openzeppelin/merkle-tree": "^1.0.8",
+    "@types/node": "^22.0.0",
+    "hardhat": "^2.30.0",
+    "typescript": "~5.8.3",
+    "ts-node": "^10.9.2"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1"
+  }
+}
